@@ -1,27 +1,19 @@
 ## Oi! Eu sou o Gustavo Tavares  👋
 
 <br>
-Tenho 16 anos, sou cuiabano mas moro em Santa Catarina. Apaixonado por animes e basquete.
-Estudando programação. Minhas habilidades abrangem o desenvolvimento com C#, ASP.NET, .NET Core. Além disso, estou familiarizado com Git/GitHub para controle de versão. No lado front-end: HTML, CSS e JavaScript.
+Analista de QA e estudante de Sistemas de Informação. Sou cuiabano, moro em Santa Catarina e sou apaixonado por animes e basquete.
+Trabalho com testes de aplicações web (funcionais, de regressão e automação com Playwright) e também desenvolvo com C#, .NET, JavaScript, React e Angular. Uso Git/GitHub para controle de versão. No front-end: HTML, CSS e JavaScript.
 
 
 <br>
 <br>
 
 
-> Estudante do 2º ano do Ensino Médio.
+> Estudante de Sistemas de Informação | Analista de QA | Inglês: A2 (B1 em andamento)
 
 
 
 <br>
-
-### Technologies:
-<div style="display: inline_block">
-  <img align="center" alt="HTML" height="30" width="40" src="./readmeGustavo/html5.svg">
-  <img align="center" alt="CSS" height="30" width="40" src="./readmeGustavo/css3.svg">
-  <img align="center" alt="Javascript" height="30" width="40" src="./readmeGustavo/javascript.svg">
-  <img align="center" alt="Csharp" height="30" width="40" src="./readmeGustavo/csharp.svg">
-</div>
 
 ##
 ### Contact me:
@@ -44,8 +36,8 @@ Estudando programação. Minhas habilidades abrangem o desenvolvimento com C#, A
 
 <div align="center">
   <a href="https://github.com/GustavoTavaresAlmeida">
-  <img height="200em" src="https://github-readme-stats.vercel.app/api?username=GustavoTavaresAlmeida&show_icons=true&theme=vision-friendly-dark&inclue_all_commit=true" />
-  <img height="250em" src="https://github-readme-stats.vercel.app/api/top-langs?username=GustavoTavaresAlmeida&layout-default&langs_count=5&theme=vision-friendly-dark" />
+  <img height="200em" src="https://github-readme-stats.vercel.app/api?username=GustavoTavaresAlmeida&show_icons=true&theme=vision-friendly-dark&include_all_commits=true" />
+  <img height="250em" src="https://github-readme-stats.vercel.app/api/top-langs?username=GustavoTavaresAlmeida&langs_count=5&theme=vision-friendly-dark" />
   </a>
 </div>
 <br>
